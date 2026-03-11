@@ -49,5 +49,5 @@
 
 ---
 
-<img width="433" height="893" alt="image" src="https://github.com/user-attachments/assets/c5bfa14d-a14c-4e37-b0ae-1a24fdbf6079" />
 
+<img width="1000" height="1000" alt="Без имени-1" src="https://github.com/user-attachments/assets/bdfd8616-b74d-4d65-a8bc-3166343bfe3a" />
